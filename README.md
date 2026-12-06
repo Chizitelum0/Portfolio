@@ -46,8 +46,8 @@ Run Locally
 
 The application source code is located in the "my-portfolio/" directory.
 
-git clone https://github.com/Chizitelum0/My-portfolio-.git
-cd My-portfolio-/my-portfolio
+git clone https://github.com/Chizitelum0/Portfolio-.git
+cd Portfolio-/My-portfolio
 npm install
 npm run dev
 
